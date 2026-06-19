@@ -1,0 +1,89 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f8f5f0;
+}
+
+header{
+    background:linear-gradient(135deg,#8B4513,#D2691E);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:36px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.urunler{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:25px;
+}
+
+.kart{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+    transition:0.3s;
+}
+
+.kart:hover{
+    transform:translateY(-5px);
+}
+
+.kart img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.kart h2{
+    text-align:center;
+}
+
+.kart p{
+    text-align:center;
+}
+
+button{
+    width:90%;
+    margin:5px auto;
+    display:block;
+    background:#c75b12;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#a74809;
+}
+
+.sepet{
+    max-width:700px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+}
+
+.whatsapp{
+    background:#25D366;
+}
+
+.whatsapp:hover{
+    background:#1da851;
+}
